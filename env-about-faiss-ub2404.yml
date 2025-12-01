@@ -1,0 +1,42 @@
+name: env-about-faiss-ub2404
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+  - rapidsai
+dependencies:
+  - python=3.11
+  - faiss-gpu=1.13.0
+  - cupy
+  - cudnn
+  - cutensor
+  - nccl
+  - cuvs
+  - pip
+  - pip:
+      - accelerate
+      - bs4
+      - datasets
+      - evaluate
+      - fastapi
+      - gradio
+      - hf-xet
+      - markdownify
+      - matplotlib
+      - pandas
+      - requests
+      - sacremoses
+      - scikit-learn
+      - sentence-transformers
+      - sentencepiece
+      - streamlit
+      - tokenizers
+      - transformers
+
+variables:
+  HF_HUB_DISABLE_PROGRESS_BARS: "1"
+  HF_HUB_DISABLE_SYMLINKS_WARNING: "1"
+  TF_ENABLE_ONEDNN_OPTS: "0"
+  TRANSFORMERS_VERBOSITY: error
+  HF_DATASETS_OFFLINE: "1"
+  TRANSFORMERS_OFFLINE: "1"
